@@ -66,14 +66,14 @@ Unduh dan instal dari [ollama.com](https://ollama.com)
 Pilih model sesuai kemampuan hardware Anda:
 
 ```bash
-# Rekomendasi untuk semua pengguna
-ollama pull qwen2.5:7b
+# Light (CPU-only or under 16GB RAM):
+bangundwir/bahasa-4b-chat or gemma2:2b
 
-# Alternatif ringkas (lebih cepat, RAM lebih sedikit)
-ollama pull llama3.2:3b
+# Mid (16GB RAM, or 8-12GB VRAM):
+Supa-AI/llama3-8b-cpt-sahabatai-v1-instruct:q4_1 or sailor2:8b
 
-# Alternatif lain
-ollama pull gemma3:4b
+# High (24GB+ VRAM):
+csalab/sahabatai1 (Sahabat-AI Gemma2-9B) or sailor2:20b (Recomended)
 ```
 
 ### Langkah 3: Jalankan Ollama
