@@ -89,13 +89,10 @@ OLLAMA_ORIGINS=* ollama serve
 ### Langkah 4: Jalankan Aplikasi
 
 ```bash
-# Opsi A: Langsung buka file (paling mudah)
-# Buka index.html di browser
-
-# Opsi B: Local server (direkomendasikan untuk konsistensi)
+# Opsi A: Local server (direkomendasikan untuk konsistensi)
 npx serve .
 
-# Opsi C: Python
+# Opsi B: Python
 python -m http.server 8080
 ```
 
@@ -113,10 +110,10 @@ python -m http.server 8080
 
 | Model | Kualitas | Kecepatan | RAM | Rekomendasi |
 |-------|----------|-----------|-----|-------------|
-| `qwen2.5:7b` | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐ | ~8GB | **Terbaik** untuk kebanyakan pengguna |
+| `bangundwir/bahasa-4b-chat` | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐ | ~8GB | **Terbaik** untuk kebanyakan pengguna |
 | `llama3.2:3b` | ⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ | ~4GB | Untuk komputer dengan RAM terbatas |
-| `gemma3:4b` | ⭐⭐⭐⭐ | ⭐⭐⭐⭐ | ~5GB | Alternatif seimbang |
-| `llama3.1:8b` | ⭐⭐⭐⭐⭐ | ⭐⭐⭐ | ~10GB | Untuk hasil premium, perlu GPU |
+| `Supa-AI/llama3-8b-cpt-sahabatai-v1-instruct:q4_1` | ⭐⭐⭐⭐ | ⭐⭐⭐⭐ | ~24GB | Alternatif seimbang |
+| `sailor2:20b` | ⭐⭐⭐⭐⭐ | ⭐⭐⭐ | ~24GB | Untuk hasil premium, perlu GPU |
 
 > **Tips:** Model dengan `qwen2.5:7b` direkomendasikan karena keseimbangan kualitas dan kecepatan yang baik untuk tugas paraphrasing Bahasa Indonesia.
 
