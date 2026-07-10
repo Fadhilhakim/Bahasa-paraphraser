@@ -226,6 +226,27 @@ body {
   animation: pulse 1.5s ease-in-out infinite;
 }
 
+.header-github {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  color: var(--color-text-muted);
+  border-radius: var(--radius-md);
+  transition: all var(--transition-fast);
+}
+
+.header-github:hover {
+  color: var(--color-text);
+  background: var(--color-bg-tertiary);
+}
+
+.header-github:focus {
+  outline: none;
+  box-shadow: var(--shadow-focus);
+}
+
 @keyframes pulse {
   0%, 100% { opacity: 1; }
   50% { opacity: 0.4; }

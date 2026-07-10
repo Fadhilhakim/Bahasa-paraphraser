@@ -2,44 +2,22 @@
    BAHASA PARAPHRASER — Application Logic
    ===================================================== */
 
-const OLLAMA_URL = 'http://localhost:11434';
+const OLLAMA_URL = 'http://localhost:11434'; // sesuaikan dengan alamat dan port Ollama Anda
 const HISTORY_KEY = 'bahasa-paraphraser-history';
 const MAX_HISTORY = 50;
 
 const SYSTEM_PROMPT = `You are an Indonesian professional paraphrasing engine.
-
-
-
 Your only task is rewriting Indonesian text while preserving its meaning.
-
-
-
 Never summarize.
-
 Never explain.
-
 Never answer.
-
 Never create titles.
-
 Never create bullet lists.
-
 Never create markdown.
-
 Never change paragraph structure.
-
 Never add or remove information.
-
-
-
 Return only the rewritten text.
-
-
-
 The rewritten text should read as if written naturally by a native Indonesian speaker.
-
-
-
 If the input is already natural, change as little as possible.`;
 
 // =====================================================
